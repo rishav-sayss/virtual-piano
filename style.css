@@ -1,0 +1,136 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+}
+
+main {
+    width: 100%;
+    height: 100%;
+    background-image: url("https://cdn.dribbble.com/userupload/20026860/file/original-c97e09cd48a3f869a568df142af02a83.gif");
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    padding-bottom: 50px;
+}
+
+.piano {
+    padding: 0px 20px;
+    background-color: rgba(250, 250, 250, 0.063);
+    backdrop-filter: blur(5px);
+    border-radius: 10px;
+
+    h1 {
+        font-size: 90px;
+        text-align: center;
+        font-family: Arial, Helvetica, sans-serif;
+        color: rgb(255, 255, 255);
+        -webkit-text-stroke: 1px red;
+    }
+
+    .hide-names button {
+        padding: 10px 20px;
+        text-align: end;
+        font-size: 30px;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: 200;
+        cursor: pointer;
+        border-radius: 5px;
+        border: none;
+        margin: 10px auto;
+    }
+
+    .whitekey {
+        padding: 0px 10px 10px 10px;
+        display: flex;
+        background-color: #fff;
+        margin: 0 auto;
+        border-bottom-left-radius: 5px;
+        border-bottom-right-radius: 5px;
+        position: relative;
+    }
+
+    .blackey {
+        position: absolute;
+        z-index: 9;
+        top: 0px;
+        left: 30px;
+        width: 35px;
+        height: 110px;
+        border-bottom-left-radius: 7px;
+        border-bottom-right-radius: 7px;
+        background-color: rgb(0, 0, 0);
+        color: white;
+        font-family: Arial, Helvetica, sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: flex-end;
+        cursor: pointer;
+        box-shadow: 0px 7px 1px #D2D2D2;
+    }
+
+    .keyword {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .btn {
+        padding-bottom: 20px;
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: flex-end;
+        width: 50px;
+        height: 260px;
+        border: 1px solid rgb(169, 150, 150);
+        font-size: 20px;
+        font-weight: 300;
+        font-family: monospace;
+        border-bottom-right-radius: 5px;
+        border-bottom-left-radius: 5px;
+        box-shadow: 0px 7px 1px #D2D2D2;
+        cursor: pointer;
+    }
+}
+
+@media(max-width:450px) {
+    main {
+        width: 100%;
+        background-color: red;
+        .piano{
+            h1{
+                font-size: 40px;
+            }
+
+           .hide-names button{
+            padding: 7px 10px;
+            font-size: 20px;
+        }
+        }
+        .whitekey {
+            width: 100%;
+            display: grid;
+            grid-template-columns: repeat(15, 1fr);
+            .btn {
+                width: 100%;
+                .blackey {
+                    width: 100%;
+                    left: 10px;
+                    .keyword{
+                        span{
+                           font-size: 10px; 
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
